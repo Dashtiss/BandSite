@@ -1,0 +1,8 @@
+Django>=5.0
+psycopg2-binary
+djangorestframework
+django-cors-headers
+django-environ
+music21
+django-channels
+boto3
